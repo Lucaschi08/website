@@ -62,9 +62,9 @@ services:
       text: 用國語或台語清楚說明美國大學的錄取方式，留足時間回答每個問題。
   prices:
     - name: 單次諮詢
-      price: "[價格] / 小時"
+      price: "$50 / 小時"
     - name: 文書套裝方案
-      price: "[價格]，共 [次數] 次"
+      price: "$120，共 3 次"
     - name: 完整申請季
       price: "[價格]"
 principles:
@@ -96,4 +96,4 @@ contact:
   button: 預約時間
   email_label: Email：
   line_label: LINE：
-footer: © 2026 Lucas Chi。獨立學生顧問，與加州大學柏克萊分校或任何大學均無隸屬或背書關係。
+footer: © 2026 Lucas Chi。獨立學生顧問
