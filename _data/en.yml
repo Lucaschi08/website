@@ -1,6 +1,9 @@
 meta:
   title: Lucas Chi — US College Admissions Guidance
-  description: Bilingual US college admissions guidance in English, Mandarin and Taiwanese for students in Taiwan and Taiwanese-American families, from a UC Berkeley student.
+  description: >-
+    Bilingual US college admissions guidance in English, Mandarin and Taiwanese
+    for students in Taiwan and Taiwanese-American families, from a UC Berkeley
+    student.
 nav:
   why: why me
   services: services
@@ -11,7 +14,11 @@ hero:
   eyebrow: US college admissions guidance — in English, 國語 & 台語
   headline_line1: Applying to US colleges?
   headline_line2: Learn from someone who just did it.
-  intro: I'm Lucas Chi, a Cognitive Science and Economics student at UC Berkeley. I help students in Taiwan and Taiwanese-American families plan, build and write strong applications, in whichever language your family is most comfortable with.
+  intro: >-
+    I'm Lucas Chi, a Cognitive Science and Economics student at UC Berkeley. I
+    help students in Taiwan and Taiwanese-American families plan, build and
+    write strong applications, in whichever language your family is most
+    comfortable with.
   primary_button: Book a free 30-minute call
   secondary_button: See services
 admitted:
@@ -43,28 +50,37 @@ why:
   heading: Why work with me
   items:
     - title: Recent, firsthand experience
-      text: I went through UC and private-college applications recently. My advice reflects admissions now, not ten years ago.
+      text: >-
+        I went through UC and private-college applications recently. My advice
+        reflects admissions now, not ten years ago.
     - title: Real research access
-      text: As a high-schooler I earned research positions at UC Irvine, UCLA and a Fremont program. I'll show your student how.
+      text: >-
+        As a high-schooler I earned research positions at UC Irvine, UCLA and a
+        Fremont program. I'll show your student how.
     - title: Your family's language
-      text: Sessions in English, Mandarin or Taiwanese Hokkien. California evenings line up with Taiwan mornings.
+      text: >-
+        Sessions in English, Mandarin or Taiwanese Hokkien. California evenings
+        line up with Taiwan mornings.
 services:
   heading: Services
-  intro: ""
   items:
     - title: Strategy & school list
-      text: Reach, target and likely schools, with a timeline for testing and deadlines.
+      text: >-
+        Reach, target and likely schools, with a timeline for testing and
+        deadlines.
     - title: Activities & research
       text: Research programs, competitions and leadership that fit real interests.
     - title: Essay coaching
       text: UC PIQs and Common App essays. I coach; your student writes.
     - title: Parent consultation
-      text: US admissions explained in Mandarin or Taiwanese, with time for every question.
+      text: >-
+        US admissions explained in Mandarin or Taiwanese, with time for every
+        question.
   prices:
     - name: Single session
-      price: "[YOUR PRICE] / hour"
+      price: $50 / hour
     - name: Essay package
-      price: "[YOUR PRICE] for [NUMBER] sessions"
+      price: $120 for 3 sessions
     - name: Full cycle
       price: "[YOUR PRICE]"
 principles:
@@ -81,8 +97,18 @@ principles:
 about:
   heading: About me
   paragraphs:
-    - I grew up in the Bay Area in a family from Taiwan, and I speak English, Mandarin and Taiwanese Hokkien, with conversational French. At UC Berkeley I study Cognitive Science and Economics, do neuroscience research in the Adesnik Lab, and analyze data for the Berkeley Economic Review, including a study of how countries' admissions systems shape social mobility.
-    - "In high school I was president of four organizations: Model UN, the History Club, the Science Bowl team and the California Scholarship Federation. I've also taught for years: training MUN delegates, running history tutoring and olympiad training, and teaching biology to K–8 students at the Lawrence Hall of Science."
+    - >-
+      I grew up in the Bay Area in a family from Taiwan, and I speak English,
+      Mandarin and Taiwanese Hokkien, with conversational French. At UC Berkeley
+      I study Cognitive Science and Economics, do neuroscience research in the
+      Adesnik Lab, and analyze data for the Berkeley Economic Review, including
+      a study of how countries' admissions systems shape social mobility.
+    - >-
+      In high school I was president of four organizations: Model UN, the
+      History Club, the Science Bowl team and the California Scholarship
+      Federation. I've also taught for years: training MUN delegates, running
+      history tutoring and olympiad training, and teaching biology to K–8
+      students at the Lawrence Hall of Science.
   honors:
     - Model UN President
     - History Club President
@@ -92,8 +118,12 @@ about:
     - Led team to the International History Olympiad
 contact:
   heading: Begin with a free 30-minute conversation
-  text: Tell me where your student is and what you're hoping for. We'll decide together whether working together makes sense.
+  text: >-
+    Tell me where your student is and what you're hoping for. We'll decide
+    together whether working together makes sense.
   button: Book a time
   email_label: "Email:"
   line_label: "LINE:"
-footer: © 2026 Lucas Chi. Independent student consultant; not affiliated with or endorsed by UC Berkeley or any university.
+footer: >-
+  © 2026 Lucas Chi. Independent student consultant; not affiliated with or
+  endorsed by UC Berkeley or any university.
