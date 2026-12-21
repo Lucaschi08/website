@@ -1,0 +1,99 @@
+meta:
+  title: Lucas Chi — 美國大學申請輔導
+  description: 由柏克萊加大學生提供的美國大學申請輔導，可用英文、國語或台語溝通，服務台灣學生與在美台灣家庭。
+nav:
+  why: 為什麼選我
+  services: 服務項目
+  about: 關於我
+  language_switch: English
+  button: 免費諮詢
+hero:
+  eyebrow: 美國大學申請輔導 · English · 國語 · 台語
+  headline_line1: 申請美國大學？
+  headline_line2: 讓剛走過這條路的人陪你準備。
+  intro: 我是 Lucas Chi，目前就讀加州大學柏克萊分校（UC Berkeley），主修認知科學與經濟學。我協助台灣的學生與在美台灣家庭規劃、準備並寫出有力的申請資料，用全家最自在的語言溝通。
+  primary_button: 預約 30 分鐘免費諮詢
+  secondary_button: 查看服務項目
+admitted:
+  heading: 我錄取的學校
+  note: 以上為我本人的錄取結果
+  schools:
+    - name: 加州大學柏克萊分校
+      detail: UC Berkeley
+    - name: 加州大學洛杉磯分校
+      detail: UCLA
+    - name: 倫敦大學學院
+      detail: UCL · 倫敦
+    - name: 聖安德魯斯大學
+      detail: St Andrews · 蘇格蘭
+    - name: 愛丁堡大學
+      detail: Edinburgh · 蘇格蘭
+    - name: 加州大學聖地牙哥分校
+      detail: UC San Diego
+credentials:
+  - title: 加州大學柏克萊分校
+    detail: 認知科學與經濟學
+  - title: 神經科學研究
+    detail: Adesnik 實驗室 · UC Irvine · UCLA
+  - title: 全國冠軍
+    detail: 美國國家生物學測驗，2025
+  - title: 升學制度研究
+    detail: Berkeley Economic Review
+why:
+  heading: 為什麼選擇我
+  items:
+    - title: 最新的親身經驗
+      text: 我不久前才完成加州大學與私立大學的申請，我的建議反映的是現在的錄取方式，而不是十年前的。
+    - title: 知道怎麼找到真正的研究機會
+      text: 高中時，我陸續在 UC Irvine、UCLA 和弗利蒙（Fremont）的研究計畫取得研究職位。我會帶孩子找到並爭取有意義的機會。
+    - title: 用您家人習慣的語言溝通
+      text: 可以用英文、國語或台語進行，讓家長和學生都能一起參與。加州的晚上正好是台灣的早上。
+services:
+  heading: 服務項目
+  intro: 每位學生都從一次免費諮詢開始，之後可選擇單次諮詢或套裝方案。
+  items:
+    - title: 選校策略與時程規劃
+      text: 擬定夢幻校、目標校與保底校的平衡名單，並規劃考試、申請與截止日期的時程。
+    - title: 課外活動與研究規劃
+      text: 打造有重點的個人背景：找到符合孩子真正興趣的研究計畫、競賽與領導機會。
+    - title: 申請文書指導
+      text: 協助發想與修改 UC 個人陳述（PIQ）及 Common App 文書。我負責指導，文章由學生自己寫。
+    - title: 家長諮詢
+      text: 用國語或台語清楚說明美國大學的錄取方式，留足時間回答每個問題。
+  prices:
+    - name: 單次諮詢
+      price: "[價格] / 小時"
+    - name: 文書套裝方案
+      price: "[價格]，共 [次數] 次"
+    - name: 完整申請季
+      price: "[價格]"
+principles:
+  heading: 我的原則
+  items:
+    - title: 我絕不代寫文書。
+      text: 文章是學生自己的，我的工作是幫他們找到自己的故事，並寫得更好。
+    - title: 沒有人能保證錄取。
+      text: 任何保證錄取特定學校的人，都是在誤導您。
+    - title: 每個申請季只收少數學生，
+      text: 讓每個家庭都得到真正的關注。
+    - title: 您的資料絕對保密。
+      text: 未經同意，我不會分享學生的任何資料或結果。
+about:
+  heading: 關於我
+  paragraphs:
+    - 我在舊金山灣區長大，家人來自台灣，會說英文、國語和台語，也能用法文對話。在柏克萊，我主修認知科學與經濟學，在 Adesnik 實驗室從事神經科學研究，並擔任 Berkeley Economic Review 的實證分析員，其中一項研究比較不同國家的升學制度如何影響社會流動。
+    - 高中時，我擔任過四個學生社團的社長：模擬聯合國、歷史社、科學盃隊和加州獎學金聯盟（CSF）。我也有多年的教學經驗：培訓模聯代表、帶領歷史課業輔導與奧林匹亞競賽訓練，並在柏克萊勞倫斯科學館（Lawrence Hall of Science）教 K–8 學生生物。
+  honors:
+    - 模擬聯合國社長
+    - 歷史社社長
+    - 科學盃隊長
+    - CSF 社長
+    - 美國生物奧林匹亞（USABO）榮譽獎
+    - 帶隊晉級國際歷史奧林匹亞
+contact:
+  heading: 從 30 分鐘免費諮詢開始
+  text: 告訴我孩子目前的進度和您的期待，我們一起看看是否適合合作，完全沒有壓力。
+  button: 預約時間
+  email_label: Email：
+  line_label: LINE：
+footer: © 2026 Lucas Chi。獨立學生顧問，與加州大學柏克萊分校或任何大學均無隸屬或背書關係。

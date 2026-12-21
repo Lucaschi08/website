@@ -1,0 +1,458 @@
+# Pages CMS configuration: defines the editing forms at app.pagescms.org
+media:
+  input: images
+  output: /images
+content:
+- name: shared
+  label: Contact & photo (both languages)
+  type: file
+  path: _data/shared.yml
+  fields:
+  - name: email
+    label: Email address
+    type: string
+  - name: booking_link
+    label: Booking link
+    type: string
+    description: Paste your Calendly (or similar) link. Leave empty and the "Book a time" button opens an email to you instead.
+  - name: line_id
+    label: LINE ID
+    type: string
+    description: Leave empty to hide the LINE line.
+  - name: headshot
+    label: Headshot photo
+    type: image
+    description: Shown at the top of both pages. Portrait (4:5) photos look best.
+  - name: headshot_alt
+    label: Photo description (for screen readers)
+    type: string
+- name: english
+  label: English page
+  type: file
+  path: _data/en.yml
+  fields:
+  - name: meta
+    label: Browser tab & search results
+    type: object
+    fields:
+    - name: title
+      label: Page title (browser tab)
+      type: string
+    - name: description
+      label: Search-engine description
+      type: text
+      description: Shown under your link in Google results.
+  - name: nav
+    label: Top menu
+    type: object
+    fields:
+    - name: why
+      label: '"Why me" link'
+      type: string
+    - name: services
+      label: '"Services" link'
+      type: string
+    - name: about
+      label: '"About" link'
+      type: string
+    - name: language_switch
+      label: Language switch link
+      type: string
+    - name: button
+      label: Menu button
+      type: string
+  - name: hero
+    label: Top of page (hero)
+    type: object
+    fields:
+    - name: eyebrow
+      label: Small line above headline
+      type: string
+    - name: headline_line1
+      label: Headline – line 1
+      type: string
+    - name: headline_line2
+      label: Headline – line 2
+      type: string
+      description: Leave empty for a one-line headline.
+    - name: intro
+      label: Intro paragraph
+      type: text
+    - name: primary_button
+      label: Main button
+      type: string
+    - name: secondary_button
+      label: Second button
+      type: string
+  - name: admitted
+    label: '"Where I was admitted" band'
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: note
+      label: Small note on the right
+      type: string
+    - name: schools
+      label: Schools
+      type: object
+      fields:
+      - name: name
+        label: School name
+        type: string
+      - name: detail
+        label: Small line under the name
+        type: string
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{name}'
+  - name: credentials
+    label: Credentials strip
+    type: object
+    fields:
+    - name: title
+      label: Title (gold)
+      type: string
+    - name: detail
+      label: Detail
+      type: string
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title}'
+  - name: why
+    label: '"Why work with me"'
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: items
+      label: Reasons
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+      - name: text
+        label: Text
+        type: text
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{title}'
+  - name: services
+    label: Services
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: intro
+      label: Intro line
+      type: text
+      description: Optional. Leave empty to hide.
+    - name: items
+      label: Services
+      type: object
+      fields:
+      - name: title
+        label: Service name
+        type: string
+      - name: text
+        label: Description
+        type: text
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{title}'
+    - name: prices
+      label: Prices
+      type: object
+      fields:
+      - name: name
+        label: Package name
+        type: string
+      - name: price
+        label: Price
+        type: string
+        description: e.g. $80 / hour
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{name}: {price}'
+  - name: principles
+    label: Principles
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: items
+      label: Principles
+      type: object
+      fields:
+      - name: title
+        label: Bold part
+        type: string
+      - name: text
+        label: Rest of the sentence
+        type: string
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{title}'
+  - name: about
+    label: About me
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: paragraphs
+      label: Paragraphs
+      type: text
+      list: true
+    - name: honors
+      label: Honors (gold line)
+      type: string
+      list: true
+  - name: contact
+    label: Contact section
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: button
+      label: Button text
+      type: string
+    - name: email_label
+      label: Label before email
+      type: string
+    - name: line_label
+      label: Label before LINE ID
+      type: string
+  - name: footer
+    label: Footer text
+    type: text
+- name: chinese
+  label: 中文 page
+  type: file
+  path: _data/zh.yml
+  fields:
+  - name: meta
+    label: Browser tab & search results
+    type: object
+    fields:
+    - name: title
+      label: Page title (browser tab)
+      type: string
+    - name: description
+      label: Search-engine description
+      type: text
+      description: Shown under your link in Google results.
+  - name: nav
+    label: Top menu
+    type: object
+    fields:
+    - name: why
+      label: '"Why me" link'
+      type: string
+    - name: services
+      label: '"Services" link'
+      type: string
+    - name: about
+      label: '"About" link'
+      type: string
+    - name: language_switch
+      label: Language switch link
+      type: string
+    - name: button
+      label: Menu button
+      type: string
+  - name: hero
+    label: Top of page (hero)
+    type: object
+    fields:
+    - name: eyebrow
+      label: Small line above headline
+      type: string
+    - name: headline_line1
+      label: Headline – line 1
+      type: string
+    - name: headline_line2
+      label: Headline – line 2
+      type: string
+      description: Leave empty for a one-line headline.
+    - name: intro
+      label: Intro paragraph
+      type: text
+    - name: primary_button
+      label: Main button
+      type: string
+    - name: secondary_button
+      label: Second button
+      type: string
+  - name: admitted
+    label: '"Where I was admitted" band'
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: note
+      label: Small note on the right
+      type: string
+    - name: schools
+      label: Schools
+      type: object
+      fields:
+      - name: name
+        label: School name
+        type: string
+      - name: detail
+        label: Small line under the name
+        type: string
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{name}'
+  - name: credentials
+    label: Credentials strip
+    type: object
+    fields:
+    - name: title
+      label: Title (gold)
+      type: string
+    - name: detail
+      label: Detail
+      type: string
+    list:
+      collapsible:
+        collapsed: true
+        summary: '{title}'
+  - name: why
+    label: '"Why work with me"'
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: items
+      label: Reasons
+      type: object
+      fields:
+      - name: title
+        label: Title
+        type: string
+      - name: text
+        label: Text
+        type: text
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{title}'
+  - name: services
+    label: Services
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: intro
+      label: Intro line
+      type: text
+      description: Optional. Leave empty to hide.
+    - name: items
+      label: Services
+      type: object
+      fields:
+      - name: title
+        label: Service name
+        type: string
+      - name: text
+        label: Description
+        type: text
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{title}'
+    - name: prices
+      label: Prices
+      type: object
+      fields:
+      - name: name
+        label: Package name
+        type: string
+      - name: price
+        label: Price
+        type: string
+        description: e.g. $80 / hour
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{name}: {price}'
+  - name: principles
+    label: Principles
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: items
+      label: Principles
+      type: object
+      fields:
+      - name: title
+        label: Bold part
+        type: string
+      - name: text
+        label: Rest of the sentence
+        type: string
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{title}'
+  - name: about
+    label: About me
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: paragraphs
+      label: Paragraphs
+      type: text
+      list: true
+    - name: honors
+      label: Honors (gold line)
+      type: string
+      list: true
+  - name: contact
+    label: Contact section
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: text
+      label: Text
+      type: text
+    - name: button
+      label: Button text
+      type: string
+    - name: email_label
+      label: Label before email
+      type: string
+    - name: line_label
+      label: Label before LINE ID
+      type: string
+  - name: footer
+    label: Footer text
+    type: text

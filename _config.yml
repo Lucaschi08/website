@@ -1,0 +1,4 @@
+# Jekyll settings for GitHub Pages. Site text lives in _data/ (edit it in Pages CMS).
+title: Lucas Chi — College Admissions Guidance
+exclude:
+  - README.md
