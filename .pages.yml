@@ -12,9 +12,9 @@ content:
     label: Email address
     type: string
   - name: booking_link
-    label: Booking link
+    label: Calendly link
     type: string
-    description: Paste your Calendly (or similar) link. Leave empty and the "Book a time" button opens an email to you instead.
+    description: Paste your Calendly booking link (e.g. https://calendly.com/your-name/consultation). The calendar then appears on both pages. Leave empty and "Book a time" opens an email to you instead.
   - name: line_id
     label: LINE ID
     type: string
@@ -219,6 +219,14 @@ content:
       label: Honors (gold line)
       type: string
       list: true
+  - name: booking
+    label: Booking calendar
+    type: object
+    fields:
+    - name: note
+      label: Note above the calendar
+      type: text
+      description: Only shown once a Calendly link is set under Contact & photo.
   - name: contact
     label: Contact section
     type: object
@@ -434,6 +442,14 @@ content:
       label: Honors (gold line)
       type: string
       list: true
+  - name: booking
+    label: Booking calendar
+    type: object
+    fields:
+    - name: note
+      label: Note above the calendar
+      type: text
+      description: Only shown once a Calendly link is set under Contact & photo.
   - name: contact
     label: Contact section
     type: object
