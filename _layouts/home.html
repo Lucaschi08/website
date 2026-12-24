@@ -9,7 +9,7 @@
 {%- if page.lang == "zh" -%}
   {%- assign root = "../" -%}{%- assign html_lang = "zh-Hant" -%}
   {%- assign other_href = "../" -%}{%- assign other_lang = "en" -%}
-  {%- assign alt_en = "../" -%}{%- assign alt_zh = "./" -%}
+  {%- assign page_url = site.site_address | append: "/zh/" -%}
   {%- assign body_size = "18px" -%}{%- assign lh = "1.8" -%}
   {%- assign h1 = "54px; line-height: 1.3; font-weight: 700" -%}{%- assign h2 = "40px" -%}
   {%- assign h3 = "22px" -%}{%- assign svc_h3 = "21px" -%}{%- assign cred = "20px; font-weight: 600" -%}
@@ -18,7 +18,7 @@
 {%- else -%}
   {%- assign root = "" -%}{%- assign html_lang = "en" -%}
   {%- assign other_href = "zh/" -%}{%- assign other_lang = "zh-Hant" -%}
-  {%- assign alt_en = "./" -%}{%- assign alt_zh = "zh/" -%}
+  {%- assign page_url = site.site_address | append: "/" -%}
   {%- assign body_size = "20px" -%}{%- assign lh = "1.6" -%}
   {%- assign h1 = "70px; line-height: 1.02; font-weight: 600" -%}{%- assign h2 = "50px" -%}
   {%- assign h3 = "27px" -%}{%- assign svc_h3 = "26px" -%}{%- assign cred = "24px; font-weight: 700" -%}
@@ -48,14 +48,30 @@
 <title>{{ t.meta.title | escape }}</title>
 <link rel="icon" href="{{ root }}favicon.svg" type="image/svg+xml">
 <meta name="description" content="{{ t.meta.description | escape }}">
-<link rel="alternate" hreflang="en" href="{{ alt_en }}">
-<link rel="alternate" hreflang="zh-Hant" href="{{ alt_zh }}">
+<link rel="canonical" href="{{ page_url }}">
+<link rel="alternate" hreflang="en" href="{{ site.site_address }}/">
+<link rel="alternate" hreflang="zh-Hant" href="{{ site.site_address }}/zh/">
+<link rel="alternate" hreflang="x-default" href="{{ site.site_address }}/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Lucas Chi">
+<meta property="og:title" content="{{ t.meta.title | escape }}">
+<meta property="og:description" content="{{ t.meta.description | escape }}">
+<meta property="og:url" content="{{ page_url }}">
+<meta property="og:image" content="{{ site.site_address }}/preview-{{ page.lang }}.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="{% if page.lang == "zh" %}zh_TW{% else %}en_US{% endif %}">
+<meta name="twitter:card" content="summary_large_image">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500&amp;family=EB+Garamond:ital,wght@0,400;0,500;1,400{% if page.lang == "zh" %}&amp;family=Noto+Serif+TC:wght@400;500;600;700{% endif %}&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#121A2C}
 a{color:#D8B56A}a:hover{color:#ECCF8E}
 html{scroll-behavior:smooth}
 h1{text-wrap:balance}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;align-items:baseline;gap:20px;padding:18px 0}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:#D8B56A;font-size:1.2em;line-height:1}
+.faq details[open] summary::after{content:"\2212"}
 @media (max-width:640px){h1{font-size:38px!important}h2{font-size:30px!important}section>div,section,header{padding-left:20px!important;padding-right:20px!important}}
 </style>
 </head>
@@ -137,6 +153,15 @@ h1{text-wrap:balance}
 </div>
 </div>
 </section>
+
+{% if s.show_faq and t.faq.items.size > 0 %}
+<section id="faq" class="faq" style="border-top: 1px solid #2A3550; background: #0D1322">
+<div style="max-width: 860px; margin: 0 auto; padding: 88px 32px">
+<h2 style="margin: 0 0 32px; font-family: {{ hf }}; font-weight: 600; font-size: {{ h2 }}; text-align: center">{{ t.faq.heading | escape }}</h2>
+{% for q in t.faq.items %}<details style="border-top: 1px solid #2A3550{% if forloop.last %}; border-bottom: 1px solid #2A3550{% endif %}"{% if forloop.first %} open{% endif %}><summary style="font-family: {{ hf }}; font-weight: 600; font-size: {{ h3 }}; line-height: 1.3">{{ q.question | escape }}</summary><p style="margin: 0 0 22px; max-width: 760px; color: #E2DACA">{{ q.answer | escape }}</p></details>
+{% endfor %}</div>
+</section>
+{% endif %}
 
 <section id="contact" style="background: #D8B56A; color: #121A2C">
 {% if calendly %}

@@ -51,7 +51,7 @@ why:
   items:
     - title: Recent, firsthand experience
       text: >-
-        I went through UC and private-college applications recently. My advice
+        I went through UC and UK university applications recently. My advice
         reflects admissions now, not ten years ago.
     - title: Real research access
       text: >-
@@ -116,6 +116,23 @@ about:
     - CSF President
     - USABO Honorable Mention
     - Led team to the International History Olympiad
+faq:
+  heading: Questions parents ask
+  items:
+  - question: When should we start?
+    answer: For essays and the school list, spring or summer before senior year gives your student room to think. For activities and research, 9th or 10th grade is better. UC applications are usually due around the end of November, and many other deadlines fall in early January.
+  - question: Will you write the essays?
+    answer: No. Your student writes every word. I ask questions, help find the right story, and comment on drafts so the next version is stronger.
+  - question: Are you a professional counselor?
+    answer: No. I'm a current UC Berkeley student who went through this recently, and I haven't worked in an admissions office. What I offer is firsthand, up-to-date experience at a student-friendly price.
+  - question: How do sessions work?
+    answer: We meet online by video, and a paid session is 60 minutes. Parents are welcome to join any session. We can speak English, Mandarin or Taiwanese.
+  - question: We live in Taiwan. Do the times work?
+    answer: Yes. Friday and Saturday evenings in California are Saturday and Sunday mornings in Taiwan, which works best for students. Parents who want to talk on a weekday can book a Taiwan morning.
+  - question: How do payment and refunds work?
+    answer: Single sessions are paid before the session, and packages before the first one. You can stop at any time and get back the fee for sessions you haven't used. It's all in a short written agreement you see before paying anything.
+  - question: What if we need to reschedule?
+    answer: Tell me at least 24 hours ahead and we'll move it at no cost. Illness and emergencies are always fine.
 booking:
   note: Times are shown in your own time zone, so families in Taiwan can pick a slot directly.
 contact:

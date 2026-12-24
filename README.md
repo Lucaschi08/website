@@ -16,4 +16,7 @@ Lucas Chi's US college admissions guidance site, served by GitHub Pages.
 - `_layouts/home.html` — the design (only edit to change the look)
 - `index.html`, `zh/index.html` — tiny stubs that pick the language
 - `.pages.yml` — defines the Pages CMS editing forms
+- `_config.yml` — `site_address` must match the public address (update it when a domain is connected)
+- `preview-en.jpg`, `preview-zh.jpg` — picture shown when a link is shared in LINE, Facebook, etc.
+- `sitemap.xml` — page list for Google
 - `images/` — photos uploaded through Pages CMS

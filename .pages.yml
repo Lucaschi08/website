@@ -26,6 +26,10 @@ content:
   - name: headshot_alt
     label: Photo description (for screen readers)
     type: string
+  - name: show_faq
+    label: Show the FAQ on both pages
+    type: boolean
+    description: Turn on once you have checked the answers in both languages.
 - name: english
   label: English page
   type: file
@@ -219,6 +223,28 @@ content:
       label: Honors (gold line)
       type: string
       list: true
+  - name: faq
+    label: Parent FAQ
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: items
+      label: Questions
+      type: object
+      fields:
+      - name: question
+        label: Question
+        type: string
+      - name: answer
+        label: Answer
+        type: text
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{question}'
+    description: Hidden until you turn on "Show the FAQ" under Contact & photo.
   - name: booking
     label: Booking calendar
     type: object
@@ -442,6 +468,28 @@ content:
       label: Honors (gold line)
       type: string
       list: true
+  - name: faq
+    label: Parent FAQ
+    type: object
+    fields:
+    - name: heading
+      label: Heading
+      type: string
+    - name: items
+      label: Questions
+      type: object
+      fields:
+      - name: question
+        label: Question
+        type: string
+      - name: answer
+        label: Answer
+        type: text
+      list:
+        collapsible:
+          collapsed: true
+          summary: '{question}'
+    description: Hidden until you turn on "Show the FAQ" under Contact & photo.
   - name: booking
     label: Booking calendar
     type: object

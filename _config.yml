@@ -1,4 +1,6 @@
 # Jekyll settings for GitHub Pages. Site text lives in _data/ (edit it in Pages CMS).
 title: Lucas Chi — College Admissions Guidance
+# Public address of the site, no trailing slash. Change this when a custom domain is connected.
+site_address: https://lucaschi08.github.io/website
 exclude:
   - README.md
