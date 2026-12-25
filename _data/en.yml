@@ -10,7 +10,7 @@ nav:
   language_switch: 中文
   button: free consultation
 hero:
-  eyebrow: US college admissions guidance — in English, 國語 & 台語
+  eyebrow: US college admissions guidance — in English & 中文
   headline_line1: Applying to US colleges?
   headline_line2: Learn from someone who just did it.
   intro: >-
@@ -57,8 +57,8 @@ why:
         Fremont program. I'll show your student how.
     - title: Your family's language
       text: >-
-        Sessions in English, Mandarin or Taiwanese Hokkien. California evenings
-        line up with Taiwan mornings.
+        Sessions in English or Mandarin, so parents and students can both take
+        part. Evening and weekend times, shown in your own time zone.
 services:
   heading: Services
   items:
@@ -72,7 +72,7 @@ services:
       text: UC PIQs and Common App essays. I coach; your student writes.
     - title: Parent consultation
       text: >-
-        US admissions explained in Mandarin or Taiwanese, with time for every
+        US admissions explained in English or Mandarin, with time for every
         question.
   prices:
     - name: Single session
@@ -96,8 +96,8 @@ about:
   heading: About me
   paragraphs:
     - >-
-      I grew up in the Bay Area in a family from Taiwan, and I speak English,
-      Mandarin, with conversational French. At UC Berkeley I study Cognitive
+      I grew up in the Bay Area in a family from Taiwan, and I speak English
+      and Mandarin, with conversational French. At UC Berkeley I study Cognitive
       Science and Economics, do neuroscience research in the Adesnik Lab, and
       analyze data for the Berkeley Economic Review, including a study of how
       countries' admissions systems shape social mobility.
@@ -135,13 +135,12 @@ faq:
     - question: How do sessions work?
       answer: >-
         We meet online by video, and a paid session is 60 minutes. Parents are
-        welcome to join any session. We can speak English, Mandarin or
-        Taiwanese.
-    - question: We live in Taiwan. Do the times work?
+        welcome to join any session. We can speak English or Mandarin.
+    - question: We live outside the US. Do the times work?
       answer: >-
-        Yes. Friday and Saturday evenings in California are Saturday and Sunday
-        mornings in Taiwan, which works best for students. Parents who want to
-        talk on a weekday can book a Taiwan morning.
+        Yes. The booking calendar shows every time in your own time zone.
+        Evenings in California are mornings in East Asia, and there are daytime
+        slots on weekends.
     - question: How do payment and refunds work?
       answer: >-
         Single sessions are paid before the session, and packages before the
@@ -154,8 +153,7 @@ faq:
         and emergencies are always fine.
 booking:
   note: >-
-    Times are shown in your own time zone, so families in Taiwan can pick a slot
-    directly.
+    Times are shown in your own time zone, wherever you live.
 contact:
   heading: Begin with a free 30-minute conversation
   text: >-
